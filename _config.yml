@@ -1,0 +1,7 @@
+title: "独坐书生"
+description: "个人随笔与日常记录"
+lang: zh-CN
+timezone: Asia/Shanghai
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
