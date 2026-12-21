@@ -7,7 +7,9 @@
 
 ## 最近写下的文字
 
-文章将按照时间顺序陆续整理在这里。
+{% raw %}{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | relative_url }}) · {{ post.date | date: "%Y年%-m月%-d日" }}
+{% endfor %}{% endraw %}
 
 ---
 
