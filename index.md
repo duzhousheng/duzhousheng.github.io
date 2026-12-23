@@ -1,3 +1,6 @@
+---
+layout: default
+---
 
 一些日常记录，一些阅读与思考。
 
@@ -7,9 +10,9 @@
 
 ## 最近写下的文字
 
-{% raw %}{% for post in site.posts %}
-- [{{ post.title }}]({{ post.url | relative_url }}) · {{ post.date | date: "%Y年%-m月%-d日" }}
-{% endfor %}{% endraw %}
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | relative_url }}) · {{ post.date | date: "%Y年%m月%d日" }}
+{% endfor %}
 
 ---
 
